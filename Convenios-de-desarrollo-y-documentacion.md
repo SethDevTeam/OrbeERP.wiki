@@ -33,17 +33,23 @@ En la medida de lo posible usar:
 
 Se busca realizar una implementación de metodologías ágiles para el desarrollo del proyecto. Se adoptaran algunos eventos y artefactos SCRUM adaptados a la realidad de nuestro equipo de trabajo, como se describe a continuación:
 
-### Sprint
+### Eventos Scrum
+
+#### Sprint
 
 Se realizaran pequeños sprints de una semana, esto ajustado al proceso de entrega del proyecto.
 
-### Sprint planing / review
+#### Sprint planing / review
 
 Al inicio de cada sprint, se realizara una reunion con el equipo, donde se acordaran tareas a realizar y como se realizaran.
 Adicional, por simplicidad, en la misma reunion se realizara la evaluación del sprint anterior, con el propósito de actualizar el backlog
 
-### Dailys
+#### Dailys
 
 Se harán reuniones diarias en un horario a convenir, preferiblemente en horas de las noche, donde se informara al equipo las novedades en el desarrollo según las practicas recomendadas de SCRUM. (#Salejalito?) Se dejará registro de estas reuniones en la documentación del proyecto.
 
-Respecto a los artefactos SCRUM 
+### Artefactos
+
+Respecto a los artefactos SCRUM se emplearan los siguientes:
+- Backlog (En el tablero se diferencia el product del sprint backlog en las columnas 'Backlog' y 'ToDo' respectivamente)
+- Incrementos
