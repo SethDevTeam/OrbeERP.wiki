@@ -25,13 +25,24 @@ En la medida de lo posible usar:
 
 [Ver referencia](https://dev.to/marmariadev/estrategias-de-nomenclatura-para-ramas-en-git-mejorando-la-gestion-de-proyectos-de-software-3efa)
 
+---
+
 # Trabajo de equipo
 
 ## Horarios
 
+Se busca un compromiso de al menos 5 horas de trabajo al dia de lunes a viernes. Siempre procurando reservar un espacio adicional para la realización de las [reuniones diarias](#Dailys)
+
+## Integrantes y roles
+
+- Andres Leonardo Leguizamón Gutierrez: Lider de proyecto, programador front, diseño de arquitectura, product owner
+
+- Juan Jose Peña Becerra
+- David Alejandro Gonzalez Caballero
+
 ## Metodologia SCRUM y devOps
 
-Se busca realizar una implementación de metodologías ágiles para el desarrollo del proyecto. Se adoptaran algunos eventos y artefactos SCRUM adaptados a la realidad de nuestro equipo de trabajo, como se describe a continuación:
+Se busca realizar una implementación de metodologías ágiles para el desarrollo del proyecto. Se adoptaran algunos eventos y artefactos SCRUM adaptados a la realidad de nuestro equipo de trabajo. Se basa [La Guía de Scrum](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-Latin-South-American.pdf)
 
 ### Eventos Scrum
 
