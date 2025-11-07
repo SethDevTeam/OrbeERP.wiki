@@ -1,2 +1,2 @@
 # Welcome to the OrbeERP wiki!
-[link](#MD-Examples-Guide)
+[Guía Markdown](MD-Examples-Guide)
