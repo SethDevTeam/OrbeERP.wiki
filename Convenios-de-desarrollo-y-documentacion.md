@@ -6,12 +6,12 @@ Se busca que el proyecto tenga un alcance extendido, pese a que su alcance inici
 
 ## Tipado
 
-- PascalCase -> Archivos, carpetas, clases, funciones y demas.
+- PascalCase -> Archivos, carpetas, clases, funciones y demás.
 - camelCase -> variables
 
 ## Carpetas
 
-//Pendiente según tecnologias a usar
+//Pendiente según tecnologías a usar
 
 ## Manejo de herramientas
 
@@ -36,9 +36,8 @@ Se busca un compromiso de al menos 5 horas de trabajo al dia de lunes a viernes.
 ## Integrantes y roles
 
 - Andres Leonardo Leguizamón Gutierrez: Lider de proyecto, programador front, diseño de arquitectura, product owner
-
-- Juan Jose Peña Becerra
-- David Alejandro Gonzalez Caballero
+- Juan Jose Peña Becerra: Back
+- David Alejandro Gonzalez Caballero: Diseñador UX
 
 ## Metodologia SCRUM y devOps
 
@@ -57,7 +56,7 @@ Adicional, por simplicidad, en la misma reunion se realizara la evaluación del 
 
 #### Dailys
 
-Se harán reuniones diarias en un horario a convenir, preferiblemente en horas de las noche, donde se informara al equipo las novedades en el desarrollo según las practicas recomendadas de SCRUM. (#Salejalito?) Se dejará registro de estas reuniones en la documentación del proyecto.
+Se harán reuniones diarias en un horario a convenir, preferiblemente en horas de las noche, donde se informara al equipo las novedades en el desarrollo según las practicas recomendadas de SCRUM.
 
 ### Artefactos
 
